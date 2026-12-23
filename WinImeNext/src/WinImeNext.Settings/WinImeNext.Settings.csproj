@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>WinImeNext.Settings</AssemblyName>
+    <RootNamespace>WinImeNext.Settings</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <ApplicationIcon>Assets\ten-years.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ten-years-icon.png"/>
+    <Resource Include="Assets\ten-years.ico"/>
+    <Resource Include="Assets\ten-years-tray.ico"/>
+    <Resource Include="Assets\mode-zh.ico"/>
+    <Resource Include="Assets\mode-en.ico"/>
+    <Resource Include="Assets\Fonts\*.ttf"/>
+    <Resource Include="Assets\decade_en_gloss.lua"/>
+    <Resource Include="Assets\decade_en_gloss_data.lua"/>
+    <Resource Include="Assets\decade_en_commit.lua"/>
+    <Resource Include="Assets\decade_en_phrases.lua"/>
+    <Resource Include="Assets\decade_en_phrases.tsv"/>
+    <Resource Include="Assets\decade_en_gloss.tsv"/>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WinImeNext.Settings.Core\WinImeNext.Settings.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="WinImeNext.Settings.Tests" />
+  </ItemGroup>
+</Project>

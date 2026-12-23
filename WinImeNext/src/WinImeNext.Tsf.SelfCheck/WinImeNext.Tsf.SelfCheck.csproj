@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WinImeNext.Tsf.SelfCheck</AssemblyName>
+    <RootNamespace>WinImeNext.Tsf.SelfCheck</RootNamespace>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WinImeNext.Tsf\WinImeNext.Tsf.csproj" />
+    <ProjectReference Include="..\WinImeNext.TsfInterop\WinImeNext.TsfInterop.csproj" />
+  </ItemGroup>
+</Project>

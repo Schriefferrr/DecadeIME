@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>WinImeNext.TsfInterop</AssemblyName>
+    <RootNamespace>WinImeNext.TsfInterop</RootNamespace>
+    <!-- Native ABI names are intentional and must stay recognizable. -->
+    <NoWarn>$(NoWarn);CA1707;CA1720;CA1716;CA1401;CA1711</NoWarn>
+  </PropertyGroup>
+</Project>

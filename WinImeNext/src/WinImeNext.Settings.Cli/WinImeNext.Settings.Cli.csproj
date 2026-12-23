@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WinImeNext.Settings.Cli</AssemblyName>
+    <RootNamespace>WinImeNext.Settings.Cli</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WinImeNext.Settings.Core\WinImeNext.Settings.Core.csproj" />
+  </ItemGroup>
+</Project>

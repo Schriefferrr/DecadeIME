@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WinImeNext.Diagnostics</AssemblyName>
+    <RootNamespace>WinImeNext.Diagnostics</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WinImeNext.Core\WinImeNext.Core.csproj" />
+    <ProjectReference Include="..\WinImeNext.TsfInterop\WinImeNext.TsfInterop.csproj" />
+  </ItemGroup>
+</Project>

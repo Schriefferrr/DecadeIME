@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>WinImeNext.Settings.Core</AssemblyName>
+    <RootNamespace>WinImeNext.Settings.Core</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_gloss.lua"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_gloss.lua" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_gloss_data.lua"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_gloss_data.lua" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_commit.lua"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_commit.lua" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_phrases.lua"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_phrases.lua" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_phrases.tsv"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_phrases.tsv" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_en_gloss.tsv"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_en_gloss.tsv" />
+    <EmbeddedResource Include="..\WinImeNext.Settings\Assets\decade_mode_bridge.lua"
+                      LogicalName="WinImeNext.Settings.Core.Assets.decade_mode_bridge.lua" />
+  </ItemGroup>
+</Project>

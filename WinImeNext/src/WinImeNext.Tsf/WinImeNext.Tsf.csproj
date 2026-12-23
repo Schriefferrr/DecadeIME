@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AssemblyName>WinImeNext.Tsf</AssemblyName>
+    <RootNamespace>WinImeNext.Tsf</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CA1720</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WinImeNext.Core\WinImeNext.Core.csproj" />
+    <ProjectReference Include="..\WinImeNext.TsfInterop\WinImeNext.TsfInterop.csproj" />
+  </ItemGroup>
+</Project>

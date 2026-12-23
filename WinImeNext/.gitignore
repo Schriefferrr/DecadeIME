@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+artifacts/
+*.user
+.vs/
+*.nupkg
+*.log
+*.jsonl
+__pycache__/
+*.py[cod]
