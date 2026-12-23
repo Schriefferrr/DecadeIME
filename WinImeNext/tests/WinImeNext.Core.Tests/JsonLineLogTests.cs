@@ -56,7 +56,7 @@ public sealed class JsonLineLogTests
         StringAssert.Contains(content, "\"reason\":\"test\"");
         StringAssert.Contains(content, "\"eaten\":false");
         StringAssert.Contains(content, "\"count\":2");
-        Assert.AreEqual(1, Regex.Matches(content, Environment.NewLine).Count);
+        Assert.AreEqual(1, Regex.Count(content, Environment.NewLine));
     }
 
     [TestMethod]
