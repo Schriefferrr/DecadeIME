@@ -2,10 +2,18 @@
 
 ![十年输入法设置中心](WinImeNext/docs/images/settings-center.png)
 
+[![Latest release](https://img.shields.io/github/v/release/Schriefferrr/DecadeIME?style=flat-square&label=Release)](https://github.com/Schriefferrr/DecadeIME/releases/latest)
+[![License](https://img.shields.io/github/license/Schriefferrr/DecadeIME?style=flat-square)](LICENSE)
+
 **十年输入法**是一套面向 Windows 的中文输入体验：以成熟稳定的
 [Weasel / Rime](https://github.com/rime/weasel) 为输入内核，提供统一的 WPF
 设置中心、可高度自定义的候选框、离线中英短译、剪切板记忆，以及可复现的
 离线安装与卸载流程。
+
+## 下载
+
+[下载十年输入法 v63 离线安装包](https://github.com/Schriefferrr/DecadeIME/releases/download/v63/DecadeIME-v63-win-x64.zip)
+（约 212.9 MB），完整解压后双击 `安装十年输入法.exe`。
 
 ## 特性
 
