@@ -90,3 +90,9 @@ dotnet run --project .\src\WinImeNext.Settings\WinImeNext.Settings.csproj
 本项目自研代码以 [MIT License](LICENSE) 发布。Weasel、librime、Rime 方案、
 字体、CC-CEDICT 衍生短译表和离线翻译模型分别遵循其上游许可证，详见
 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate
+by [SignPath Foundation](https://signpath.org/). See the project's
+[CODE_SIGNING.md](../CODE_SIGNING.md) and [PRIVACY.md](../PRIVACY.md).

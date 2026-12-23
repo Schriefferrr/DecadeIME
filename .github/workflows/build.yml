@@ -1,0 +1,43 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Test core
+        run: dotnet test .\WinImeNext\tests\WinImeNext.Core.Tests\WinImeNext.Core.Tests.csproj --nologo --verbosity minimal
+
+      - name: Test settings core
+        run: dotnet test .\WinImeNext\tests\WinImeNext.Settings.Core.Tests\WinImeNext.Settings.Core.Tests.csproj --nologo --verbosity minimal
+
+      - name: Test settings UI
+        run: dotnet test .\WinImeNext\tests\WinImeNext.Settings.Tests\WinImeNext.Settings.Tests.csproj --nologo --verbosity minimal
+
+      - name: Build solution
+        run: dotnet build .\WinImeNext\WinImeNext.sln --configuration Release --nologo
+
+      - name: Build settings center
+        run: dotnet publish .\WinImeNext\src\WinImeNext.Settings\WinImeNext.Settings.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:EnableCompressionInSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o .\ci-out\settings --nologo
+
+      - name: Upload unsigned build
+        uses: actions/upload-artifact@v4
+        with:
+          name: DecadeIME-unsigned-settings
+          path: ci-out/settings/WinImeNext.Settings.exe
+          if-no-files-found: error
